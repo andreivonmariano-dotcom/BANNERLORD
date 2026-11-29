@@ -86,3 +86,5 @@ INV-001 terminal result: remote process 35128 completed exit 0 in reported 202.8
 - [L011 native encounter observation](CU80/L011.md): installed visibility/inspection/hostility and event contracts, isolated observer r2 compiled, 100 pure checks; native validation pending.
 
 - [L012 native encounter observer](CU80/L012.md): actual activation, one hostile name/count corroboration, 7 complete samples and verified rollback; no battle or wounded baseline.
+
+- [L013 targeted native combat acquisition](CU80/L013.md): four quest families, 20 selected installed bodies, original47/47; native acquisition and acceptance not run.
