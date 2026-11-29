@@ -82,3 +82,5 @@ INV-001 terminal result: remote process 35128 completed exit 0 in reported 202.8
 - [L009 clean native control](CU80/L009.md): fresh process baseline reload, unwounded Concerns negative case, movement control limitation, verified complete rollback.
 
 - [L010 dedicated map stop and dispatch regression](CU80/L010.md): native visual pause trials, corrected unintended hover route, 7/7 offline checks, safe rollback; positive encounter not run.
+
+- [L011 native encounter observation](CU80/L011.md): installed visibility/inspection/hostility and event contracts, isolated observer r2 compiled, 100 pure checks; native validation pending.
